@@ -1,36 +1,92 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌸 CuteTree SaaS 🌳
 
-## Getting Started
+**CuteTree** adalah platform "Link-in-Bio" SaaS yang mengusung estetika **Cute-alism**. Platform ini memungkinkan pengguna untuk membuat halaman profil pribadi yang estetik dengan warna pastel, border tebal, dan elemen interaktif seperti pemutar lofi, hewan peliharaan virtual, dan buku tamu.
 
-First, run the development server:
+![Next.js](https://img.shields.io/badge/Next.js-15+-000000?style=for-the-badge&logo=next.js)
+![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-38B2AC?style=for-the-badge&logo=tailwind-css)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Managed-336791?style=for-the-badge&logo=postgresql)
 
+---
+
+## ✨ Fitur Utama
+
+- 🎨 **Cute-alism Design System**: Antarmuka yang hangat dengan palet warna pastel, border tebal (`#4a3e3d`), dan efek *pop shadow*.
+- 🔗 **Link Management**: Kelola tautan sosial media Anda dengan mudah melalui dashboard yang intuitif.
+- 🐾 **Virtual Pet**: Temani pengunjung profil Anda dengan hewan peliharaan digital yang interaktif.
+- 📻 **Lofi Radio Player**: Putar musik lofi langsung di halaman profil untuk menciptakan suasana santai.
+- 📖 **Guestbook**: Biarkan pengunjung meninggalkan pesan manis di profil Anda.
+- 📊 **Analytics Dasar**: Pantau jumlah klik pada setiap tautan yang Anda bagikan.
+- 🌓 **Theme Selector**: Kustomisasi warna latar belakang dan elemen profil sesuai selera.
+
+---
+
+## 🚀 Teknologi yang Digunakan
+
+- **Frontend**: Next.js 15+ (App Router), React 19, TypeScript.
+- **Styling**: Tailwind CSS v4 dengan konfigurasi tema khusus di `globals.css`.
+- **Backend**: Next.js Server Actions & API Routes.
+- **Database**: PostgreSQL (Native `pg` client).
+- **Icons**: Lucide React.
+- **UI Components**: Shadcn/ui (Customized for Cute-alism) & Base UI.
+
+---
+
+## 🛠️ Persiapan & Instalasi
+
+### 1. Prasyarat
+- Node.js 20.x atau lebih baru.
+- Database PostgreSQL (Lokal atau Cloud seperti Supabase/Neon).
+
+### 2. Kloning Repositori
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/KINGXDENI/my-cute-tree.git
+cd my-cute-tree
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 3. Instalasi Dependensi
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 4. Konfigurasi Environment Variables
+Buat file `.env` di direktori root dan tambahkan konfigurasi berikut:
+```env
+DATABASE_URL=postgresql://user:password@localhost:5432/cutetree
+JWT_SECRET=rahasia_super_cute_anda
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 5. Jalankan Aplikasi
+```bash
+npm run dev
+```
+Buka [http://localhost:3000](http://localhost:3000) untuk melihat hasilnya.
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 📂 Struktur Proyek
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- `src/app`: Logika routing dan halaman utama (Login, Register, Dashboard, Profile).
+- `src/components`: Komponen UI interaktif (VirtualPet, LofiPlayer, Guestbook, dll).
+- `src/app/actions`: Server Actions untuk menangani logika database (Auth, Links, Profile).
+- `src/lib`: Utilitas database dan fungsi bantuan lainnya.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 🎨 Filosofi Desain (Cute-alism)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Aplikasi ini menggunakan variabel CSS khusus yang didefinisikan di `src/app/globals.css`:
+- **Warna Teks**: `#4a3e3d` (Coklat gelap hangat).
+- **Background**: Gradien pastel (`#ffdee9` ke `#e2d1f9`).
+- **Shadow**: `shadow-cute-pop` (Efek bayangan retro tebal).
+- **Radius**: `24px` (Sangat membulat untuk kesan lembut).
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## 📝 Kontribusi
+
+Kontribusi selalu diterima! Silakan buka *issue* atau kirimkan *pull request* untuk meningkatkan fitur atau memperbaiki bug.
+
+---
+
+Made with ❤️ by **Deni** © 2026
